@@ -10,7 +10,7 @@ def configurar_modelo_llm():
     """Configura y devuelve el modelo de IA generativa de Google."""
     try:
         genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
-        modelo = genai.GenerativeModel('gemini-3.1-pro-preview')
+        modelo = genai.GenerativeModel('google/gemini-3.8-flash')
         #modelo = genai.GenerativeModel('gemini-2.0-flash')
         return modelo
     except Exception as e:
